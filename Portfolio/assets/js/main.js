@@ -430,4 +430,23 @@
 
 			});
 
+		const group = document.querySelector('.card-group');
+
+		group.addEventListener('click', (event) => {
+			// Check if the clicked element is a Read More button
+			const btn = event.target.closest('.read-more-btn');
+			if (!btn) return;
+
+			// Find the specific parent card and its text element
+			const card = btn.closest('.card');
+			const text = card.querySelector('.card-text');
+
+			// Toggle the clamped state only for this card
+			const isClamped = text.classList.toggle('clamped');
+
+			// Update only this button's text and accessibility state
+			btn.textContent = isClamped ? 'Read More' : 'Read Less';
+			btn.setAttribute('aria-expanded', !isClamped);
+		});
+
 })(jQuery);

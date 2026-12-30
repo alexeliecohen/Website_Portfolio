@@ -82,12 +82,12 @@
 
         <section id="one">
             <div class="inner" id="work-experience">
-                <header class="major">
-                    <h2>
-                        <img src="Portfolio/images/icons/work-experience.svg" class="skill-icon" alt="">
-                        Work Experience
-                    </h2>
-                </header>
+                <!--                <header class="major">-->
+                <h2>
+                    <img src="Portfolio/images/icons/work-experience.svg" class="skill-icon" alt="">
+                    Work Experience
+                </h2>
+                <!--                </header>-->
                 <div class="work-experience-list">
                     <!--                    <img src="./Portfolio/images/Adaptive-Logo.svg" id="adaptive-logo"/>-->
                     <img src="./Portfolio/images/adaptive.svg" id="adaptive-logo"/>
@@ -151,243 +151,262 @@
                         <img src="Portfolio/images/icons/client.svg" class="skill-icon" alt="">
                         Client Projects</h2>
                 </header>
-                <div class="project-panels">
-                    <article>
-                        <div class="project-tile-container">
-                            <a href="https://www.bnc.ca/" target="_blank" class="image">
-                                <img src="Portfolio/images/nbc-logo.svg" alt="">
-                            </a>
-                        </div>
+                <div class="project-panels card-group">
+                    <div class="card">
+                        <article class="card-text clamped">
+                            <div class="project-tile-container">
+                                <a href="https://www.bnc.ca/" target="_blank" class="image">
+                                    <img src="Portfolio/images/nbc-logo.svg" alt="">
+                                </a>
+                            </div>
 
-                        <h3 class="major">Fraud Prevention & Detection</h3>
+                            <h3 class="major">Fraud Prevention & Detection</h3>
 
-                        <p>Team responsible for processing bank credit card transactions to detect for fraud, and money
-                            laundering.</p>
-                        <p>Designed a transaction screening system on AWS cloud using LLMs to detect for potential
-                            fraudulent activity</p>
-                        <p>Assisted in creating an automated notification service based on SNS to automatically send
-                            generated reports
-                            for detection of sensitive information </p>
-                        <p>Designed and implemented infrastructure for transaction monitoring and Business Intelligence
-                            reporting </p>
-                        <p class="role-position-container"><i class="fas fa-user-cog"></i>Mid-Level Engineer</p>
-                        <p class="role-code-container"><i class="fas fa-code"></i> Terraform, Java Spring 21, AWS, Git
-                            Actions, Github Copilot</p>
+                            <p>Team responsible for processing bank credit card transactions to detect for fraud, and
+                                money
+                                laundering.</p>
+                            <p>Designed a transaction screening system on AWS cloud using LLMs to detect for potential
+                                fraudulent activity</p>
+                            <p>Assisted in creating an automated notification service based on SNS to automatically send
+                                generated reports
+                                for detection of sensitive information </p>
+                            <p>Designed and implemented infrastructure for transaction monitoring and Business
+                                Intelligence
+                                reporting </p>
+                            <p class="role-position-container"><i class="fas fa-user-cog"></i> Mid-Level Engineer</p>
+                            <p class="role-code-container"><i class="fas fa-code"></i> Terraform, Java Spring 21, AWS, Git Actions, Github Copilot</p>
 
-                    </article>
-                    <article>
-                        <div class="project-tile-container">
-                            <a href="https://www.mercadobitcoin.com.br/" target="_blank" class="image">
-                                <img src="Portfolio/images/mercado.svg" alt="">
-                            </a>
-                        </div>
+                        </article>
+                        <button class="read-more-btn" aria-expanded="false">Read More</button>
+                    </div>
+                    <div class="card">
+                        <article class="card-text clamped">
+                            <div class="project-tile-container">
+                                <a href="https://www.mercadobitcoin.com.br/" target="_blank" class="image">
+                                    <img src="Portfolio/images/mercado.svg" alt="">
+                                </a>
+                            </div>
 
-                        <h3 class="major">Cryptocurrency Exchange Platform</h3>
-                        <p>Built out a functional trading system using high-throughput low-latency java based Adaptive
-                            enterprise solution.</p>
-                        <p>Assisted in order placement, capture, enrichment, matching and business rules validation</p>
-                        <p>Created a custom service to forward order events from into a Kafka topic used for accounting
-                            trade history</p>
-                        <p>Built out a Request for Quote (RFQ) system</p>
-                        <p>Worked with OpenAPi specification to setup a CRUD API for managing financial instruments</p>
-                        <div>
+                            <h3 class="major">Cryptocurrency Exchange Platform</h3>
+                            <p>Built out a functional trading system using high-throughput low-latency java based
+                                Adaptive
+                                enterprise solution.</p>
+                            <p>Assisted in order placement, capture, enrichment, matching and business rules
+                                validation</p>
+                            <p>Created a custom service to forward order events from into a Kafka topic used for
+                                accounting
+                                trade history</p>
+                            <p>Built out a Request for Quote (RFQ) system</p>
+                            <p>Worked with OpenAPi specification to setup a CRUD API for managing financial
+                                instruments</p>
+                            <p><i class="fas fa-user-cog"></i> Mid-Level Engineer</p>
+                            <p><i class="fas fa-code"></i> Java Spring 21, Adaptive Java-based IP, Apache Kafka, React,
+                                Gitlab CI/CD</p>
+                        </article>
+                        <button class="read-more-btn" aria-expanded="false">Read More</button>
+                    </div>
+                    <div class="card">
+                        <article class="card-text clamped">
+                            <div class="project-tile-container">
+                                <a href="https://www.broadridge.com/" target="_blank" class="image">
+                                    <img src="Portfolio/images/broadridge-logo.svg" alt="">
+                                    <!--                            <div class="centered">Live Demo</div>-->
+                                </a>
+                            </div>
 
-                        </div>
-                        <p><i class="fas fa-user-cog"></i> Mid-Level Engineer</p>
-                        <p><i class="fas fa-code"></i> Java Spring 21, Adaptive Java-based IP, Apache Kafka, React,
-                            Gitlab CI/CD</p>
+                            <h3 class="major">Broker Exchange Platform</h3>
+                            <p>Maintained and upgraded an existing brokerage platform </p>
+                            <p>Key involvement in the creation and application of business rules validation for
+                                securities
+                                trading</p>
+                            <p>Assisted in the addition of complex trading options feature.</p>
+                            <p>Coordinated the development of batch ordering strategies; i.e. bulk orders, aggregated
+                                orders, order submission via CSV for mass processing.</p>
+                            <p>Collaborated in upgrading tooling for conversion of new order types into respective FIX
+                                messaging protocols</p>
+                            <p>Assisted in a Frontend migration process from existing older version of Angular over to
+                                React TS</p>
+                            <p>Developed an extensive testing framework from scratch using Cucumber tests to assist BA
+                                and
+                                QA teams to perform extensive QA work.</p>
+                            <p>Create and CI/CD process for test validation and automated deployment for new releases to
+                                clients.</p>
 
-                    </article>
+                            <p><i class="fas fa-user-cog"></i> Mid Level Engineer</p>
+                            <p><i class="fas fa-code"></i> Java Spring, Angular, React, Gitlab CI/CD, Sybase, Oracle DBMS</p>
+                        </article>
+                        <button class="read-more-btn" aria-expanded="false">Read More</button>
+                    </div>
+                    <div class="card">
+                        <article class="card-text clamped">
+                            <div class="project-tile-container">
+                                <a href="https://www.ubs.com/ca/en.html" target="_blank" class="image">
+                                    <img src="Portfolio/images/ubs-logo.svg" alt="">
+                                    <!--                            <div class="centered">Live Demo</div>-->
+                                </a>
+                            </div>
 
-                    <article>
-                        <div class="project-tile-container">
-                            <a href="https://www.broadridge.com/" target="_blank" class="image">
-                                <img src="Portfolio/images/broadridge-logo.svg" alt="">
-                                <!--                            <div class="centered">Live Demo</div>-->
-                            </a>
-                        </div>
+                            <h3 class="major">Broker Exchange Platform</h3>
+                            <p>Broker exchange platform developed in conjunction with Broadridge Financial for Union Bank of Switzerland.</p>
+                            <p>An all encompassing platform, covering a wide range of securities, i.e. equities, options, FX, futures, metal, VRDO, etc.</p>
+<!--                            <p>Assisted in the addition of complex trading options feature.</p>-->
+                            <p>Managed communication between kafka topics for order management and rules validation.</p>
+                            <p>Assisted in building the business rules validation and order management system for the new brokerage platform.</p>
+                            <p>Worked on Frontend using React workflow testing using Storybook and Playwright.</p>
+                            <p>Developed an extensive testing framework from scratch using Cucumber tests to assist BA
+                                and QA teams to perform extensive QA work.</p>
+                            <p>Create and CI/CD process for test validation and automated deployment for new releases to
+                                clients.</p>
 
-                        <h3 class="major">Broker Exchange Platform</h3>
-                        <p>Maintained and upgraded an existing brokerage platform </p>
-                        <p>Key involvement in the creation and application of business rules validation for securities
-                            trading</p>
-                        <p>Assisted in the addition of complex trading options feature.</p>
-                        <p>Coordinated the development of batch ordering strategies; i.e. bulk orders, aggregated
-                            orders, order submission via CSV for mass processing.</p>
-                        <p>Collaborated in upgrading tooling for conversion of new order types into respective FIX
-                            messaging protocols</p>
-                        <p>Added features for submitting csv formated orders for mass processing</p>
-                        <p>Assisted in a Frontend migration process from existing older version of Angular over to React
-                            TS</p>
-                        <p>Assisted in version upgrade for current spring framework from Java 17 -> 21.</p>
-                        <p>Developed an extensive testing framework from scratch using Cucumber tests to assist BA and
-                            QA teams to perform extensive QA work.</p>
-                        <p>Create and CI/CD process for test validation and automated deployment for new releases to
-                            clients.</p>
-
-                        <p><i class="fas fa-user-cog"></i> Team Project (2 Team Members) </p>
-                        <p><i class="fas fa-code"></i> Java Spring NodeJS, Typescript React Native, SASS, Docker
-                        <p>
-                    </article>
-                    <article>
-                        <div class="project-tile-container">
-                            <a href="#" class="image">
-                                <img src="Portfolio/images/usb-logo.svg" alt="">
-                                <!--                            <div class="centered">Live Demo</div>-->
-                            </a>
-                        </div>
-                        <h3 class="major">Broker Exchange Platform</h3>
-                        <p>Live Chatbox application using Java servlet technology.</p>
-                        <p><i class="fas fa-user-cog"></i> Team Lead (Group of 4) </p>
-                        <p><i class="fas fa-code"></i> J2EE Backend, React Frontend, SASS, Docker
-                        <p>
-                    </article>
+                            <p><i class="fas fa-user-cog"></i> Mid Level Engineer</p>
+                            <p><i class="fas fa-code"></i> Java Spring, Apache Kafka, React TS, Liquibase, Kubernetes/Docker</p>
+                        </article>
+                        <button class="read-more-btn" aria-expanded="false">Read More</button>
+                    </div>
                 </div>
             </div>
         </section>
         <section id="three">
-            <!--            <div class="inner" id="skills">-->
-            <!--                <header class="major">-->
+            <div class="inner" id="skills">
+              <div class="skills">
+                <h2>
+                    <img src="Portfolio/images/icons/skill.svg" class="skill-icon" alt="">Skills
+                </h2>
 
-            <!--                </header>-->
-            <!--                <div class="skills">-->
-            <h2>
-                <img src="Portfolio/images/icons/skill.svg" class="skill-icon" alt="">
-                Skills</h2>
-            <hr>
-            <div class="technical-skills">
-                <h3><i class="icon solid alt fas fa-code"></i> Technical Skills</h3>
-                <div>
-                    <div class="technical-skills-subtitle">
-                        <ul>
-                            <h4><i class="icon solid alt fas fa-code"></i>Languages</h4>
-                            <li><i class="fab fa-java skill-icon"></i>Java</li>
-                            <li class="svg-icon-li">
-                                <img class="svg-icon skill-icon"
-                                     src="Portfolio/images/icons/typescript.svg"
-                                     alt="">
-                                Typescript
-                            </li>
-                            <li>
-                                <img
-                                        alt=""
-                                        class="svg-icon skill-icon"
-                                        src="Portfolio/images/icons/cpp.svg">C++
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="technical-skills-subtitle">
-                        <ul>
-                            <h4><i class="icon solid alt fas fa-desktop"></i>Frontend</h4>
-                            <li><i class="fab fa-react skill-icon"></i>React</li>
-                            <li><i class="fab fa-angular skill-icon"></i>Angular</li>
-                            <li><i class="fab fa-html5 skill-icon"></i>HTML</li>
-                            <li><i class="fab fa-css3-alt skill-icon"></i>CSS</li>
-                            <li><i class="fab fa-sass skill-icon"></i>SASS</li>
-                        </ul>
-                    </div>
-                    <div class="technical-skills-subtitle">
-                        <ul>
-                            <h4><i class="icon solid alt fas fa-server"></i>Backend</h4>
-                            <li><i class="fab fa-node-js"></i>NodeJS</li>
-                            <li class="svg-icon-li">
-                                <img class="svg-icon skill-icon" src="Portfolio/images/icons/spring-java.svg">
-                                Spring
-                            </li>
-                            <li><i class="fas fa-database"></i>MySQL</li>
-                            <li class="svg-icon-li">
-                                <img class="svg-icon skill-icon" src="Portfolio/images/icons/mongo-db.svg">
-                                MongoDB
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="technical-skills-subtitle">
-                        <ul>
-                            <h4><i class="icon solid alt fas fa-tools"></i>Tools</h4>
-                            <li><i class="fab fa-github"></i>Github
-                            </li>
-                            <li><i class="fab fa-java skill-icon"></i>JUnit</li>
-                            <!--                                                    <li><img src="Portfolio/images/icons/java.svg"></img>JUnit</li>-->
-                            <li class="docker-item"><i class="fab fa-docker skill-icon"></i>Docker</li>
-                            <!--                                                    <li class="docker-item"><img src="Portfolio/images/icons/docker.svg">Docker</li>-->
-                            <!--                                                    <li><i class="fab fa-linux skill-icon"></i>Bash</li>-->
-                            <li class="svg-icon-li">
-                                <img class="svg-icon skill-icon"
-                                     src="./Portfolio/images/bash-logo.svg"
-                                     alt="">Bash
-                            </li>
-                        </ul>
+                <div class="technical-skills">
+                    <h3><i class="icon solid alt fas fa-code"></i>Technical Skills</h3>
+                    <div>
+                        <div class="technical-skills-subtitle">
+                            <ul>
+                                <h4><i class="icon solid alt fas fa-code"></i>Languages</h4>
+                                <li><i class="fab fa-java skill-icon"></i>Java</li>
+                                <li class="svg-icon-li">
+                                    <img class="svg-icon skill-icon"
+                                         src="Portfolio/images/icons/typescript.svg"
+                                         alt="">
+                                    Typescript
+                                </li>
+                                <li>
+                                    <img
+                                            alt=""
+                                            class="svg-icon skill-icon"
+                                            src="Portfolio/images/icons/cpp.svg">C++
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="technical-skills-subtitle">
+                            <ul>
+                                <h4><i class="icon solid alt fas fa-desktop"></i>Frontend</h4>
+                                <li><i class="fab fa-react skill-icon"></i>React</li>
+                                <li><i class="fab fa-angular skill-icon"></i>Angular</li>
+                                <li><i class="fab fa-html5 skill-icon"></i>HTML</li>
+                                <li><i class="fab fa-css3-alt skill-icon"></i>CSS</li>
+                                <li><i class="fab fa-sass skill-icon"></i>SASS</li>
+                            </ul>
+                        </div>
+                        <div class="technical-skills-subtitle">
+                            <ul>
+                                <h4><i class="icon solid alt fas fa-server"></i>Backend</h4>
+                                <li><i class="fab fa-node-js"></i>NodeJS</li>
+                                <li class="svg-icon-li">
+                                    <img class="svg-icon skill-icon" src="Portfolio/images/icons/spring-java.svg">
+                                    Spring
+                                </li>
+                                <li><i class="fas fa-database"></i>MySQL</li>
+                                <li class="svg-icon-li">
+                                    <img class="svg-icon skill-icon" src="Portfolio/images/icons/mongo-db.svg">
+                                    MongoDB
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="technical-skills-subtitle">
+                            <ul>
+                                <h4><i class="icon solid alt fas fa-tools"></i>Tools</h4>
+                                <li><i class="fab fa-github"></i>Github
+                                </li>
+                                <li><i class="fab fa-java skill-icon"></i>JUnit</li>
+                                <!--                                                    <li><img src="Portfolio/images/icons/java.svg"></img>JUnit</li>-->
+                                <li class="docker-item"><i class="fab fa-docker skill-icon"></i>Docker</li>
+                                <!--                                                    <li class="docker-item"><img src="Portfolio/images/icons/docker.svg">Docker</li>-->
+                                <!--                                                    <li><i class="fab fa-linux skill-icon"></i>Bash</li>-->
+                                <li class="svg-icon-li">
+                                    <img class="svg-icon skill-icon"
+                                         src="./Portfolio/images/bash-logo.svg"
+                                         alt="">Bash
+                                </li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="professional-skills">
-                <h3><i class="icon solid alt fas fa-user-cog"></i> Professional Skills</h3>
-                <div>
-                    <div class="professional-skills-subtitle">
-                        <ul>
-                            <li><i class="fas fa-language skill-icon"></i>Bilingual French & English</li>
-                            <li><i class="fas fa-bullhorn skill-icon"></i>Strong Communicator</li>
-                            <li><i class="fas fa-users skill-icon"></i>Excellent Team Player</li>
-                            <li><i class="fas fa-lightbulb skill-icon"></i>Creative Problem Solver</li>
-                            <li><i class="fas fa-clock skill-icon"></i>Time Management</li>
-                        </ul>
+                <div class="professional-skills">
+                    <h3><i class="icon solid alt fas fa-user-cog"></i>Professional Skills</h3>
+                    <div>
+                        <div class="professional-skills-subtitle">
+                            <ul>
+                                <li><i class="fas fa-language skill-icon"></i>Bilingual French & English</li>
+                                <li><i class="fas fa-bullhorn skill-icon"></i>Strong Communicator</li>
+                                <li><i class="fas fa-users skill-icon"></i>Excellent Team Player</li>
+                                <li><i class="fas fa-lightbulb skill-icon"></i>Creative Problem Solver</li>
+                                <li><i class="fas fa-clock skill-icon"></i>Time Management</li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
+                <!--                    <ul class="actions">-->
+                <!--                        <li><a href="some_generic.html" class="button next">Get Started</a></li>-->
+                <!--                    </ul>-->
+                <!--    </div>-->
             </div>
-            <!--                    <ul class="actions">-->
-            <!--                        <li><a href="some_generic.html" class="button next">Get Started</a></li>-->
-            <!--                    </ul>-->
-            <!--    </div>-->
-            <!--            </div>-->
         </section>
         <section id="four" class="education-section">
-            <h3 class="education-underline"><i class="fas fa-graduation-cap"></i> Education & Awards</h3>
-            <div class="awards-education-container">
-                <div class="education">
-                    <h4><i class="icon solid alt fas fa-graduation-cap"></i>Education</h4>
+            <div class="inner">
+                <h2 class="education-underline"><i class="fas fa-graduation-cap"></i> Education & Awards</h2>
+                <div class="awards-education-container">
+                    <div class="education">
+                        <h4><i class="icon solid alt fas fa-graduation-cap"></i>Education</h4>
 
-                    <li><img class="skill-icon svg-icon" src="Portfolio/images/icons/diploma.svg"/> <em>Bachelor
-                        of Computer Science </em></li>
-                    <li><i class="fab fa-internet-explorer skill-icon"></i><em>Web Services & Applications</em>
-                    </li>
-                    <li><i class="fas fa-school skill-icon"></i>Concordia University</li>
-                    <li><i class="fas fa-calendar skill-icon"></i>June 2020</li>
-                    <li><i class="fas fa-map-marker-alt skill-icon"></i>Montreal, QC</li>
-                    <!--                        <h4><i class="icon solid alt fas fa-certificate"></i> Awards & Participation</h4>-->
-                </div>
+                        <li><img class="skill-icon svg-icon" src="Portfolio/images/icons/diploma.svg"/> <em>Bachelor
+                            of Computer Science </em></li>
+                        <li><i class="fab fa-internet-explorer skill-icon"></i><em>Web Services & Applications</em>
+                        </li>
+                        <li><i class="fas fa-school skill-icon"></i>Concordia University</li>
+                        <li><i class="fas fa-calendar skill-icon"></i>June 2021</li>
+                        <li><i class="fas fa-map-marker-alt skill-icon"></i>Montreal, QC</li>
+                        <!--                        <h4><i class="icon solid alt fas fa-certificate"></i> Awards & Participation</h4>-->
+                    </div>
 
-                <div class="awards-participation">
-                    <h4><i class="icon solid alt fas fa-award"></i>Awards & Participation</h4>
-                    <li>
-                        <img class="svg-icon skill-icon"
-                             src="Portfolio/images/icons/spaceconcordia.svg"
-                             alt="spaceconcordia">
-                        Space Concordia Robotics
-                    </li>
-                    <li>
-                        <img alt="HackConcordia"
-                             class="svg-icon skill-icon"
-                             src="Portfolio/images/icons/hackconcordia.svg">
-                        HackConcordia 3
-                    </li>
-                    <li><i class="fas fa-money-bill-wave skill-icon"></i>Scholarship Bursary Award</li>
-                    <li>
-                        <img class="svg-icon skill-icon" src="Portfolio/images/icons/queenuhacks.svg"
-                             alt="QueensuHacks">
-                        QueensHacks 2
-                    </li>
-                    <li>
-                        <img alt="UofT" class="svg-icon skill-icon" src="Portfolio/images/icons/uofthacks.svg"/>
-                        UofTHacks
-                    </li>
-                    <li class="ieee">
-                        <img alt="" class="svg-icon skill-icon" src="Portfolio/images/icons/ieee-logo.svg">
-                        IEEE Competition (2nd Place)
-                    </li>
+                    <div class="awards-participation">
+                        <h4><i class="icon solid alt fas fa-award"></i>Awards & Participation</h4>
+                        <li>
+                            <img class="svg-icon skill-icon"
+                                 src="Portfolio/images/icons/spaceconcordia.svg"
+                                 alt="spaceconcordia">
+                            Space Concordia Robotics
+                        </li>
+                        <li>
+                            <img alt="HackConcordia"
+                                 class="svg-icon skill-icon"
+                                 src="Portfolio/images/icons/hackconcordia.svg">
+                            HackConcordia 3
+                        </li>
+                        <li><i class="fas fa-money-bill-wave skill-icon"></i>Scholarship Bursary Award</li>
+                        <li>
+                            <img class="svg-icon skill-icon" src="Portfolio/images/icons/queenuhacks.svg"
+                                 alt="QueensuHacks">
+                            QueensHacks 2
+                        </li>
+                        <li>
+                            <img alt="UofT" class="svg-icon skill-icon" src="Portfolio/images/icons/uofthacks.svg"/>
+                            UofTHacks
+                        </li>
+                        <li class="ieee">
+                            <img alt="" class="svg-icon skill-icon" src="Portfolio/images/icons/ieee-logo.svg">
+                            IEEE Competition (2nd Place)
+                        </li>
+                    </div>
                 </div>
+                <!--                </header>-->
             </div>
-            <!--                </header>-->
-            <!--            </div>-->
         </section>
     </div>
 
